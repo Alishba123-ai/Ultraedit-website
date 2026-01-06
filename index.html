@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultraedit website - Alishba</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .logo img{
+            width: 164px;
+            margin: -15px;
+            cursor: pointer;
+            
+        }
+        nav {
+            display:flex;
+            justify-content: space-around;
+            align-items: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            align-items: center;
+            
+        }
+        .right ul{
+            display: flex;
+            list-style: none;
+            gap: 40px;
+            align-items: center;
+        }
+        .box0{
+            border: 0.25px solid rgb(159, 157, 157);
+            height: 80px; 
+            background-color: rgb(229, 229, 230);
+            box-shadow: 6px 18px 25px lightgray ;
+            margin: 20px; 
+            
+        }
+        .box i button{
+            position: relative;
+            left: 1650px;
+            top: 30px;
+            background-color: rgb(255, 204, 0);
+            border: 1px solid rgb(255, 204, 0);
+            font-size: large;
+            padding: 4px;
+            margin: -4px;
+            cursor: pointer;
+        }
+        .right ul li{
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+        }
+        .right ul li span {
+            padding: 0 5px;
+        }
+        
+        h1{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 48px;
+            font-weight: 500;
+            position: absolute;
+            left: 550px;
+            top: 150px;
+        }
+        h1 img{
+            margin: 20
+        }
+        h3{
+          font-size: 18px;
+          font-family:Arial, Helvetica, sans-serif;
+          font-weight: 300;
+          position: absolute;
+          left: 450px;
+          top: 250px;
+          color: gray;
+          
+        }
+        div main button{
+            padding: 15px 30px;
+            font-size: 16px;
+            width: 300px;
+            height: 60px;
+            position: absolute;
+            top: 350px;
+            left: 750px;
+            background-color: #ffd741;
+            color: black;
+        }
+        main span div{
+             position: absolute;
+             top: 50px;
+             left: 300;
+             display: inline
+        }
+        .box1 {
+            border: 1px solid rgb(180, 180, 180);
+            width:385px ;
+            height:225px ;
+            border-radius: 20px;
+            background-color:rgba(232, 230, 230, 0.883);
+            position: absolute;
+            top: 450px;
+            left: 300px;
+            text-align: center;
+        }
+        .box1 h2 pre{
+            font-family:Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            font-size: 30px;
+            margin: 30px;
+            
+        }
+        .box1 span h2{
+            font-size: 20px;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            margin: -50px;
+
+        }
+        .box1 span button{
+            width: auto;
+            height: auto;
+            background-color: #ffd741;
+            color: black;
+            position: absolute;
+            top: 120px;
+            border-radius: 15px;
+            padding: 15px;
+            left: 120px;
+            font-size: medium;
+        }
+        .box2{
+            border: 1px solid rgb(180, 180, 180);
+            width:385px ;
+            height:225px ;
+            border-radius: 20px;
+            background-color:rgba(232, 230, 230, 0.883);
+            position: absolute;
+            top: 450px;
+            left: 700px;
+        }
+        .box2 h2 pre{
+            font-family:Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            font-size: 30px;
+            margin: 30px;
+            position: absolute;
+            left: 110px;
+            top: 5px;
+            
+        }
+        .box2 span h2{
+            font-size: 20px;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            margin: -50px;
+            position:absolute;
+            left: 140px;
+            top: 130px;
+
+
+        }
+        .box2 span button{
+            width: auto;
+            height: auto;
+            background-color: #ffd741;
+            color: black;
+            position: absolute;
+            top: 120px;
+            border-radius: 15px;
+            padding: 15px;
+            left: 120px;
+            font-size: medium;
+        }
+        .box3{
+            border: 1px solid rgb(180, 180, 180);
+            width:385px ;
+            height:225px ;
+            border-radius: 20px;
+            background-color:rgba(232, 230, 230, 0.883);
+            position: absolute;
+            top: 450px;
+            left: 1100px;
+        }
+        .box3 h2 pre{
+            font-family:Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            font-size: 30px;
+            margin: 30px;
+            text-align: center;
+            
+        }
+        .box3 span h2{
+            font-size: 20px;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            margin: -50px;
+            text-align: center;
+
+        }
+        .box3 span button{
+            width: auto;
+            height: auto;
+            background-color: #ffd741;
+            position:absolute;
+            color: black;
+            position: absolute;
+            top: 120px;
+            border-radius: 15px;
+            padding: 15px;
+            left: 120px;
+            font-size: medium;
+        }
+        .box4{
+            border: 1px solid rgb(180, 180, 180);
+            width:385px ;
+            height:225px ;
+            border-radius: 20px;
+            background-color:rgba(232, 230, 230, 0.883);
+            position: absolute;
+            top: 700px;
+            left: 300px;
+        }
+        .box4 h2 pre{
+            font-family:Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            font-size: 30px;
+            margin: 30px;
+            position: absolute;
+            left: 120px;
+            
+        }
+        .box4 span h2{
+            font-size: 20px;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            margin: -50px;
+            position:absolute;
+            left:150px;
+            top: 130px;
+
+        }
+        .box4 span button{
+            width: auto;
+            height: auto;
+            background-color: #ffd741;
+            color: black;
+            position: absolute;
+            top: 120px;
+            border-radius: 15px;
+            padding: 15px;
+            left: 120px;
+            font-size: medium;
+        }
+        .box5{
+            border: 1px solid rgb(180, 180, 180);
+            width:385px ;
+            height:225px ;
+            border-radius: 20px;
+            background-color:rgba(232, 230, 230, 0.883);
+            position: absolute;
+            top: 700px;
+            left: 700px;
+        }
+        .box5 h2 pre{
+            font-family:Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            font-size: 30px;
+            margin: 30px;
+            position: absolute;
+            left: 110px;
+        }
+        .box5 span h2{
+            font-size: 20px;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            margin: -50px;
+            position:absolute;
+            left:130px;
+            top:130px
+
+
+        }
+        .box5 span button{
+            width: auto;
+            height: auto;
+            background-color: #ffd741;
+            color: black;
+            position: absolute;
+            top: 120px;
+            border-radius: 15px;
+            padding: 15px;
+            left: 120px;
+            font-size: medium;
+        }
+        .box6{
+            border: 1px solid rgb(180, 180, 180);
+            width:385px ;
+            height:225px ;
+            border-radius: 20px;
+            background-color:rgba(232, 230, 230, 0.883);
+            position: absolute;
+            top: 700px;
+            left: 1100px;
+        }
+        .box6 h2 pre{
+            font-family:Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            font-size: 30px;
+            margin: 30px;
+            text-align: center;
+        }
+        .box6 span h2{
+            font-size: 20px;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            margin: -50px;
+            text-align: center;
+
+        }
+        .box6 span button{
+            width: auto;
+            height: auto;
+            background-color: #ffd741;
+            color: black;
+            position: absolute;
+            top: 120px;
+            border-radius: 15px;
+            padding: 15px;
+            left: 120px;
+            font-size: medium;
+        }
+        .box7{
+            border: 1px solid rgb(180, 180, 180);
+            width:385px ;
+            height:225px ;
+            border-radius: 20px;
+            background-color:rgba(232, 230, 230, 0.883);
+            position: absolute;
+            top: 950px;
+            left: 300px;
+        }
+        .box7 h2 pre{
+            font-family:Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            font-size: 30px;
+            margin: 30px;
+            position: absolute;
+            left: 120px;
+            
+            
+        }
+        .box7 span h2{
+            font-size: 20px;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            margin: -50px;
+            position:absolute;
+            left:150px;
+            top: 130px;
+
+        }
+        .box7 span button{
+            width: auto;
+            height: auto;
+            background-color: #ffd741;
+            color: black;
+            position: absolute;
+            top: 120px;
+            border-radius: 15px;
+            padding: 15px;
+            left: 120px;
+            font-size: medium;
+        }
+        .box8{
+            border: 1px solid rgb(180, 180, 180);
+            width:385px ;
+            height:225px ;
+            border-radius: 20px;
+            background-color:rgba(232, 230, 230, 0.883);
+            position: absolute;
+            top: 950px;
+            left: 700px;
+        }
+        .box8 h2 pre{
+            font-family:Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            font-size: 30px;
+            margin: 30px;
+            position: absolute;
+            left: 110px;
+        }
+        .box8 span h2{
+            font-size: 20px;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            margin: -50px;
+            position:absolute;
+            left: 130px;
+            top: 130px;
+
+        }
+        .box8 span button{
+            width: auto;
+            height: auto;
+            background-color: #ffd741;
+            color: black;
+            position: absolute;
+            top: 120px;
+            border-radius: 15px;
+            padding: 15px;
+            left: 120px;
+            font-size: medium;
+        }
+        .box9{
+            border: 1px solid rgb(180, 180, 180);
+            width:385px ;
+            height:225px ;
+            border-radius: 20px;
+            background-color:rgba(232, 230, 230, 0.883);
+            position: absolute;
+            top: 950px;
+            left: 1100px;
+        }
+        .box9 h2 pre{
+            font-family:Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            font-size: 30px;
+            margin: 30px;
+            text-align: center;
+        }
+        .box9 span h2{
+            font-size: 20px;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            margin: -50px;
+            text-align: center;
+
+        }
+        .box9 span button{
+            width: auto;
+            height: auto;
+            background-color: #ffd741;
+            color: black;
+            position: absolute;
+            top: 120px;
+            border-radius: 15px;
+            padding: 15px;
+            left: 120px;
+            font-size: medium;
+        }
+        .box10{
+            border: 1px solid rgb(180, 180, 180);
+            width:385px ;
+            height:225px ;
+            border-radius: 20px;
+            background-color:rgba(232, 230, 230, 0.883);
+            position: absolute;
+            top: 1200px;
+            left: 300px;
+        }
+        .box10 h2 pre{
+            font-family:Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            font-size: 30px;
+            margin: 30px;
+            position: absolute;
+            left: 120px;
+            
+        }
+        .box10 span h2{
+            font-size: 20px;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            margin: -50px;
+            position:absolute;
+            left:150px;
+            top:130px
+        }
+        .box10 span button{
+            width: auto;
+            height: auto;
+            background-color: #ffd741;
+            color: black;
+            position: absolute;
+            top: 120px;
+            border-radius: 15px;
+            padding: 15px;
+            left: 120px;
+            font-size: medium;
+        }
+    
+        
+    </style>
+</head>
+<body>
+    <header>
+        <div class="box box0">
+            <i><button>Download</button></i><nav>        
+            <div class="logo"><img src="https://www.ultraedit.com/wp-content/uploads/2023/01/UE_Site-Logo.png" alt=""></div>
+                
+            <div class="right">
+        <ul>
+            <span><li>Products<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" color="currentColor" fill="none" stroke="#141B34" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 9.00005C18 9.00005 13.5811 15 12 15C10.4188 15 6 9 6 9" />
+</svg></li></span>
+           <span> <li>Learn<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" color="currentColor" fill="none" stroke="#141B34" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 9.00005C18 9.00005 13.5811 15 12 15C10.4188 15 6 9 6 9" />
+</svg></li></span>          
+           <span> <li>Support<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" color="currentColor" fill="none" stroke="#141B34" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 9.00005C18 9.00005 13.5811 15 12 15C10.4188 15 6 9 6 9" />
+</svg></li></span>
+           <span><li>Services<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" color="currentColor" fill="none" stroke="#141B34" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 9.00005C18 9.00005 13.5811 15 12 15C10.4188 15 6 9 6 9" />
+</svg></li></span>
+            </ul></div>
+        </nav></div>
+        <div>
+            <h1>
+                Download Ultra Edit For Windows      <img src="https://www.ultraedit.com/wp-content/uploads/2023/01/image-1-1-1.svg" alt="">
+            </h1>
+            <h3><pre>
+                Download and try UltraEdit before you buy it! This download 
+
+                  includes the full  Windows version of the text editor.</pre></h3>
+            <main><Button>
+               <a href="VSCodeUserSetup-x64-1.107.1.exe"> Download Mac or Linux version </a>
+            </Button></h3></div>
+			</div></main>
+        </div>
+        <section>
+         <div class="box box1">
+            <h2><pre>English
+            </pre></h2><span><h2>Include all Languages</h2><button>Download 64-Bit</button></span>
+         </div>
+         <div class="box box2">   <h2><pre>English
+            </pre></h2><span><h2>Include all Languages</h2><button><a href="VSCodeUserSetup-x64-1.107.1.exe">Download 64-Bit</a></button></span></div>
+         <div class="box box3">   <h2><pre>English
+            </pre></h2><span><h2>Include all Languages</h2><button><a href="VSCodeUserSetup-x64-1.107.1.exe">Download 64-Bit</a></button></span></div>
+         <div class="box box4">   <h2><pre>English
+            </pre></h2><span><h2>Include all Languages</h2><button><a href="VSCodeUserSetup-x64-1.107.1.exe">Download 64-Bit</a></button></span></div>
+         <div class="box box5">   <h2><pre>English
+            </pre></h2><span><h2>Include all Languages</h2><button><a href="VSCodeUserSetup-x64-1.107.1.exe">Download 64-Bit</a></button></span></div>
+         <div class="box box6">   <h2><pre>English
+            </pre></h2><span><h2>Include all Languages</h2><button><a href="VSCodeUserSetup-x64-1.107.1.exe">Download 64-Bit</a></button></span></div>
+         <div class="box box7">   <h2><pre>English
+            </pre></h2><span><h2>Include all Languages</h2><button><a href="VSCodeUserSetup-x64-1.107.1.exe">Download 64-Bit</a></button></span></div>
+         <div class="box box8">   <h2><pre>English
+            </pre></h2><span><h2>Include all Languages</h2><button><a href="VSCodeUserSetup-x64-1.107.1.exe">Download 64-Bit</a></button></span></div>
+         <div class="box box9">   <h2><pre>English
+            </pre></h2><span><h2>Include all Languages</h2><button><a href="VSCodeUserSetup-x64-1.107.1.exe">Download 64-Bit</a></button></span></div>
+            <div class="box box10">   <h2><pre>English
+        </pre></h2><span><h2>Include all Languages</h2><button><a href="VSCodeUserSetup-x64-1.107.1.exe">Download 64-Bit</a></button></span></div>
+    </section>
+    </header>
+</body>
+</html>
